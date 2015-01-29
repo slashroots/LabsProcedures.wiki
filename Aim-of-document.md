@@ -1,0 +1,1 @@
+This document has several purposes: to help guide software development advisors, team management, team members, and technical departments in developing and sustaining productive and successful software and services; to document functions; and to serve as a reference for questions and problems as they arise in the day-to-day operations of the SlashRoots Development Team.
