@@ -43,7 +43,7 @@ SlashRoots Foundation
 
 The purpose of this section is to create processes that can allow for the establishment of new code or make allowances for changes in an existing code-base.  A variety of methodologies exist, but it is the position of SlashRoots that we seek to utilize Agile Processes as it promotes efficient communication, generates maintainable source code, and produces software that is implemented to specification.
 
-*So **Johnny Appleseed** just joined the engineering staff of SlashRoots.  He’s fresh out of school and wants to dive right in but at SlashRoots we focus heavily on collaboration and designing for users.*  This requires adhering to the 5 main design steps:
+_So *Johnny Appleseed* just joined the engineering staff of SlashRoots.  He’s fresh out of school and wants to dive right in but at SlashRoots we focus heavily on collaboration and designing for users._  This requires adhering to the 5 main design steps:
 
 * Clear, Concise and Complete **Documentation**
 
