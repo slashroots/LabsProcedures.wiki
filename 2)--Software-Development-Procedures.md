@@ -2,7 +2,7 @@ Draft Software Development Policies and Procedures
 
 SlashRoots Foundation
 
-"To be able to choose between proprietary software packages is to be able to choose your master. Freedom means not having a master. And in the area of computing, freedom means not using proprietary software." - Richard Stallman
+> "To be able to choose between proprietary software packages is to be able to choose your master. Freedom means not having a master. And in the area of computing, freedom means not using proprietary software." - Richard Stallman
 
 **Revisions**
 
