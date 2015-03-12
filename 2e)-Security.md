@@ -44,9 +44,9 @@ All passwords should meet or exceed the following guidelines:
 
 * Contain both upper and lower case letters.
 
-* Contain at least one number (for example, 0-9).
+* Contain at least one number (for example, ```0-9```).
 
-* Contain at least one special character (for example,!$%^&*()_+|~-=\`{}[]:";'<>?,/).
+* Contain at least one special character (for example ```,!$%^&*()_+|~-=\`{}[]:";'<>?,/```).
 
 #### Key Management
 
@@ -58,4 +58,4 @@ Under no circumstances is a private key to be shared with any external or intern
 
 Passphrases generally are used for public/private key authentication. A public/private key system defines a mathematical relationship between the public key that is known by all, and the private key, that is known only to the user. Without the passphrase to unlock the private key, the user cannot gain access.
 
-A passphrase is similar to a password in use; however, it is relatively long and constructed of multiple words, which provides greater security against dictionary attacks. Strong passphrases should follow the general password construction guidelines (SANS Institute 2014) to include upper and lowercase letters, numbers, and special characters (for example, TheTrafficOnThe101Was*&!$ThisMorning!).
+A passphrase is similar to a password in use; however, it is relatively long and constructed of multiple words, which provides greater security against dictionary attacks. Strong passphrases should follow the general password construction guidelines (SANS Institute 2014) to include upper and lowercase letters, numbers, and special characters (for example, ```TheTrafficOnThe101Was*&!$ThisMorning!```).
