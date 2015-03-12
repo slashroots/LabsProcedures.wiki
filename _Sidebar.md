@@ -2,3 +2,9 @@
 * [Software Development Procedures](https://github.com/slashroots/LabsProcedures/wiki/Software-Development-Procedures#software-development-processes)
     *    [Code Formatting](https://github.com/slashroots/LabsProcedures/wiki/Code-Formatting#code-formatting-python)
     *    [Testing](https://github.com/slashroots/LabsProcedures/wiki/Testing#testing)
+    *    [Code Versioning](https://github.com/slashroots/LabsProcedures/wiki/Code-Versioning#code-versioning)
+    *    [Change Management](https://github.com/slashroots/LabsProcedures/wiki/Change-Management#change-management)
+    *    [Security](https://github.com/slashroots/LabsProcedures/wiki/Security#security)
+* [Collaborative Workflow](https://github.com/slashroots/LabsProcedures/wiki/Collaborative-Workflow#collaborative-workflow---bringing-it-all-together)
+
+* [Bibliography](https://github.com/slashroots/LabsProcedures/wiki/Bibliography)
