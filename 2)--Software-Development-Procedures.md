@@ -53,7 +53,7 @@ The purpose of this section is to create processes that can allow for the establ
 
 * Sharing and collaboration using **code versioning** tools
 
-* Operating in a **secure **environment
+* Operating in a **secure** environment
 
 ## SlashRoots Developer Toolkit
 
