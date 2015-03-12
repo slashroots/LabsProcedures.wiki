@@ -12,11 +12,11 @@ Modules should have short, all-lowercase names. Underscores can be used in the m
 
 Since module names are mapped to file names, and some file systems are case insensitive and truncate long names, it is important that module names be chosen to be fairly short -- this won't be a problem on UNIX, but it may be a problem when the code is transported to older Mac or Windows versions, or DOS.
 
-When an extension module written in C or C++ has an accompanying Python module that provides a higher level (e.g. more object oriented) interface, the C/C++ module has a leading underscore (e.g. _socket ).
+When an extension module written in ```C``` or ```C++``` has an accompanying Python module that provides a higher level (e.g. more object oriented) interface, ```the C/C++``` module has a leading underscore (e.g. ```_socket``` ).
 
 ### Class Names
 
-Class names should normally use the CapWords convention.
+Class names should normally use the ```CapWords``` convention.
 
 The naming convention for functions may be used instead in cases where the interface is documented and used primarily as a callable.
 
@@ -24,7 +24,7 @@ Note that there is a separate convention for builtin names: most builtin names a
 
 ### Function Names
 
-Function names should be lowercase, with words separated by underscores as necessary to improve readability. mixedCase is allowed only in contexts where that's already the prevailing style (e.g. threading.py), to retain backwards compatibility.
+Function names should be lowercase, with words separated by underscores as necessary to improve readability. ```mixedCase``` is allowed only in contexts where that's already the prevailing style (e.g. ```threading.py```), to retain backwards compatibility.
 
 ### Method Names and Instance variables
 
@@ -34,11 +34,11 @@ Use one leading underscore only for non-public methods and instance variables.
 
 To avoid name clashes with subclasses, use two leading underscores to invoke Python's name mangling rules.
 
-Python mangles these names with the class name: if class Foo has an attribute named __a , it cannot be accessed by Foo.__a . (An insistent user could still gain access by calling Foo._Foo__a .) Generally, double leading underscores should be used only to avoid name conflicts with attributes in classes designed to be subclassed.
+Python mangles these names with the class name: if class ```Foo``` has an attribute named ```__a``` , it cannot be accessed by ```Foo.__a``` . (An insistent user could still gain access by calling ```Foo._Foo__a``` .) Generally, double leading underscores should be used only to avoid name conflicts with attributes in classes designed to be subclassed.
 
 ### Constants
 
-Constants are usually defined on a module level and written in all capital letters with underscores separating words. Examples include MAX_OVERFLOW and TOTAL .
+Constants are usually defined on a module level and written in all capital letters with underscores separating words. Examples include ```MAX_OVERFLOW``` and ```TOTAL``` .
 
 ### Framework Usage
 
