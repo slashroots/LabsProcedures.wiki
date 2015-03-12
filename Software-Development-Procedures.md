@@ -123,10 +123,6 @@ Using the Google Drive facility ensures that all revisions and changes are track
 
 The research framework is a living document that defines your research themes and questions, but its focus will evolve and narrow over time, first as feedback is gathered from stakeholders, and then even more so over the course of field research.
 
-While not a record of insights or findings, it is reflective of an increasingly sophisticated understanding of
+While not a record of insights or findings, it is reflective of an increasingly sophisticated understanding of the context, honing in closer to the actual truth as the research unfolds.  Over time, more targeted and more detailed questions arise.
 
-the context, honing in closer to the actual truth as the research unfolds.  Over time, more targeted and more detailed questions arise.
-
-In practice, priorities tend to shift from what was originally put on paper. All practitioners know about
-
-the importance of flexibility and striking a balance between planning and operations. The research framework creates a way to adjust to shifting donor and stakeholder priorities, while also keeping the on-the-ground realities in focus.
+In practice, priorities tend to shift from what was originally put on paper. All practitioners know about the importance of flexibility and striking a balance between planning and operations. The research framework creates a way to adjust to shifting donor and stakeholder priorities, while also keeping the on-the-ground realities in focus.
