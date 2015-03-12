@@ -6,19 +6,27 @@ Working on projects with multiple collaborators and large volumes of files can b
 
 ### Binary Files
 
-These files are NOT allowed in repositories and should be managed within the .gitignore file at the root of the repository.  Changes to binary files give versioning systems a very hard time to manage and usually results in large differences between commits and therefore a larger footprint for each commit.  Allowances should be made for static binary files necessary in the code project such as images or videos.  In a python the following files should be included in the .gitignore file (https://github.com/CodeForTheCaribbean/HarvestAPI/blob/master/.gitignore).
+These files are NOT allowed in repositories and should be managed within the ```.gitignore``` file at the root of the repository.  Changes to binary files give versioning systems a very hard time to manage and usually results in large differences between commits and therefore a larger footprint for each commit.  Allowances should be made for static binary files necessary in the code project such as images or videos.  In a python the following files should be included in the ```.gitignore``` file (https://github.com/CodeForTheCaribbean/HarvestAPI/blob/master/.gitignore).
 
 ### Library Files
 
-Each developer is responsible for managing his/her library files (for python based projects).  The lib/ and lib64/ folders are by default excluded from the repository.  Also with the pip package manager, this is usually an automated process as long as a requirements file is present in the repository and actively maintained.
+Each developer is responsible for managing his/her library files (for python based projects).  The ```lib/``` and ```lib64/``` folders are by default excluded from the repository.  Also with the pip package manager, this is usually an automated process as long as a requirements file is present in the repository and actively maintained.
 
 ### Tagging
 
 This is essential for the documentation of versions throughout the project’s history (GIT 2014).  Like most VCSs, Git has the ability to tag specific points in history as being important. Typically people use this functionality to mark release points (v1.0, and so on).  The creation of an annotated tag can help with the generation of change release notes.  These notes document the changes to the project between versions.
 
-Creating an annotated tag in Git is simple. The easiest way is to specify -a when you run the tag command:
+Creating an annotated tag in Git is simple. The easiest way is to specify ```-a``` when you run the tag command:
 
-The -m specifies a tagging message, which is stored with the tag. If you don’t specify a message for an annotated tag, Git launches your editor so you can type it in (recommended).
+```
+$ git tag -a v1.4 -m 'my version 1.4'
+$ git tag
+v0.1
+v1.3
+v1.4
+```
+
+The ```-m``` specifies a tagging message, which is stored with the tag. If you don’t specify a message for an annotated tag, Git launches your editor so you can type it in (recommended).
 
 ### Basic Branch Management (Driessen 2010)
 
@@ -30,7 +38,7 @@ At the core, the development model is greatly inspired by existing models out th
 
 The master branch at origin should be familiar to every Git user. Parallel to the master branch, another branch exists called develop.
 
-We consider origin/master to be the main branch where the source code of HEAD always reflects a **production-ready** state.  When the source code in develop is deemed stable it should be merged back into master, tagged with the release number and a nice detailed message describing the changes between the previous production release and the current one.  This is VERY important, so that theoretically, we could use a Git hook script to automatically build and roll-out our software to our production servers every time there was a commit on master.
+We consider ```origin/master``` to be the main branch where the source code of ```HEAD``` always reflects a **production-ready** state.  When the source code in ```develop``` is deemed stable it should be merged back into ```master```, tagged with the release number and a nice detailed message describing the changes between the previous production release and the current one.  This is VERY important, so that theoretically, we could use a Git hook script to automatically build and roll-out our software to our production servers every time there was a commit on ```master```.
 
 ![basic branch structure](https://github.com/slashroots/LabsProcedures/blob/master/images/main-branches@2x.png?raw=true)
 
