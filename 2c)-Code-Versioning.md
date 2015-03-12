@@ -18,7 +18,7 @@ This is essential for the documentation of versions throughout the project’s h
 
 Creating an annotated tag in Git is simple. The easiest way is to specify ```-a``` when you run the tag command:
 
-```
+unix```
 $ git tag -a v1.4 -m 'my version 1.4'
 $ git tag
 v0.1
