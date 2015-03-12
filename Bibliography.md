@@ -1,4 +1,3 @@
-# Bibliography
 
 Brail, Gregory. *Why you need OAuth for your API or App.* April 8, 2010. https://blog.apigee.com/detail/why_you_need_oauth_for_your_api_or_app (accessed December 8, 2014).
 
