@@ -32,6 +32,7 @@ The master branch at origin should be familiar to every Git user. Parallel to th
 
 We consider origin/master to be the main branch where the source code of HEAD always reflects a **production-ready** state.  When the source code in develop is deemed stable it should be merged back into master, tagged with the release number and a nice detailed message describing the changes between the previous production release and the current one.  This is VERY important, so that theoretically, we could use a Git hook script to automatically build and roll-out our software to our production servers every time there was a commit on master.
 
+![basic branch structure](https://github.com/slashroots/LabsProcedures/blob/master/images/main-branches@2x.png?raw=true)
 **Figure 1 - Basic Git Model **
 
 ### Merging
