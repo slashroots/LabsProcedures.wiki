@@ -33,6 +33,7 @@ The master branch at origin should be familiar to every Git user. Parallel to th
 We consider origin/master to be the main branch where the source code of HEAD always reflects a **production-ready** state.  When the source code in develop is deemed stable it should be merged back into master, tagged with the release number and a nice detailed message describing the changes between the previous production release and the current one.  This is VERY important, so that theoretically, we could use a Git hook script to automatically build and roll-out our software to our production servers every time there was a commit on master.
 
 ![basic branch structure](https://github.com/slashroots/LabsProcedures/blob/master/images/main-branches@2x.png?raw=true)
+
 **Figure 1 - Basic Git Model **
 
 ### Merging
@@ -58,6 +59,8 @@ As you can tell, there are several reasons to merge branches.  Some of the main 
 * An experiment went well and has been approved to be a part of the project by a senior engineer.
 
 The technical details about merging are further described by Atlassian at https://www.atlassian.com/git/tutorials/using-branches.
+
+![more complex repository model](https://github.com/slashroots/LabsProcedures/blob/master/images/git-model@2x.png?raw=true)
 
 **Figure 2 - More complex Git model (usually as the project evolves and team increases in size) (Driessen 2010)**
 
