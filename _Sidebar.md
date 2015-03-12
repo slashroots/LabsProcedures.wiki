@@ -6,5 +6,4 @@
     *    [Change Management](https://github.com/slashroots/LabsProcedures/wiki/Change-Management#change-management)
     *    [Security](https://github.com/slashroots/LabsProcedures/wiki/Security#security)
 * [Collaborative Workflow](https://github.com/slashroots/LabsProcedures/wiki/Collaborative-Workflow#collaborative-workflow---bringing-it-all-together)
-
 * [Bibliography](https://github.com/slashroots/LabsProcedures/wiki/Bibliography)
